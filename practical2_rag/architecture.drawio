@@ -1,0 +1,104 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="rag-it-support" name="Поиск по инструкциям">
+    <mxGraphModel dx="1084" dy="692" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1490" pageHeight="842" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-13" edge="1" parent="1" source="TntYIRtbazzCHDR2O7Mm-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="TntYIRtbazzCHDR2O7Mm-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-24" connectable="0" parent="TntYIRtbazzCHDR2O7Mm-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="топ-3 фрагмента" vertex="1">
+          <mxGeometry relative="1" x="-0.0312" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 21px;&quot;&gt;&lt;b&gt;Qdrant&lt;/b&gt;&lt;/font&gt;&lt;div&gt;HNSW, BM25, RRF&lt;/div&gt;" vertex="1">
+          <mxGeometry height="135" width="260" x="615" y="432.5" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-16" edge="1" parent="1" source="TntYIRtbazzCHDR2O7Mm-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="TntYIRtbazzCHDR2O7Mm-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-25" connectable="0" parent="TntYIRtbazzCHDR2O7Mm-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="файлы" vertex="1">
+          <mxGeometry relative="1" x="-0.3252" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b style=&quot;&quot;&gt;PDF и DOCX&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;папка /documents&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="390" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-17" edge="1" parent="1" source="TntYIRtbazzCHDR2O7Mm-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="TntYIRtbazzCHDR2O7Mm-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-26" connectable="0" parent="TntYIRtbazzCHDR2O7Mm-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="текст и место в файле" vertex="1">
+          <mxGeometry relative="1" x="-0.4473" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;Чтение файлов&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="130" x="380" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-18" edge="1" parent="1" source="TntYIRtbazzCHDR2O7Mm-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="TntYIRtbazzCHDR2O7Mm-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-27" connectable="0" parent="TntYIRtbazzCHDR2O7Mm-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="фрагменты" vertex="1">
+          <mxGeometry relative="1" x="-0.064" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;&lt;b&gt;Нарезка текста по страницам и разделам&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="140" x="370" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-15" edge="1" parent="1" source="TntYIRtbazzCHDR2O7Mm-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="TntYIRtbazzCHDR2O7Mm-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Подготовка к поиску&lt;/font&gt;&lt;/b&gt;&lt;div&gt;векторы BGE-M3 и веса BM25&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="140" x="370" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-19" edge="1" parent="1" source="TntYIRtbazzCHDR2O7Mm-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="TntYIRtbazzCHDR2O7Mm-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-30" connectable="0" parent="TntYIRtbazzCHDR2O7Mm-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="текст вопроса" vertex="1">
+          <mxGeometry relative="1" x="-0.0275" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Вопрос сотрудника&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1100" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-14" edge="1" parent="1" source="TntYIRtbazzCHDR2O7Mm-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="TntYIRtbazzCHDR2O7Mm-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-22" connectable="0" parent="TntYIRtbazzCHDR2O7Mm-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="вектор и термины" vertex="1">
+          <mxGeometry relative="1" x="0.4093" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-20" edge="1" parent="1" source="TntYIRtbazzCHDR2O7Mm-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="TntYIRtbazzCHDR2O7Mm-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-29" connectable="0" parent="TntYIRtbazzCHDR2O7Mm-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="вопрос&amp;nbsp; и топ-3" vertex="1">
+          <mxGeometry relative="1" x="-0.1925" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Гибридный поиск&lt;br&gt;&lt;/font&gt;&lt;/b&gt;BGE-M3 и термины вопроса" vertex="1">
+          <mxGeometry height="80" width="140" x="1100" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-21" edge="1" parent="1" source="TntYIRtbazzCHDR2O7Mm-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="TntYIRtbazzCHDR2O7Mm-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-28" connectable="0" parent="TntYIRtbazzCHDR2O7Mm-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="ответ и источник" vertex="1">
+          <mxGeometry relative="1" x="-0.3703" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;b&gt;Генерация ответа&lt;/b&gt;&lt;/font&gt;&lt;div&gt;Qwen2.5 в Ollama&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1110" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="TntYIRtbazzCHDR2O7Mm-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;b&gt;Ответ&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="1110" y="720" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
